@@ -23,7 +23,7 @@ MEng in Electrical and Computer Engineering, University of Toronto. Open to part
 
 **Web and cloud:** TypeScript, React, Next.js, Node.js, Express, Socket.IO, Tailwind and shadcn/ui, PostgreSQL, Prisma, Supabase, Neon, Better Auth, Stripe, Vercel, Kubernetes, Helm, Kustomize, Prometheus and Grafana, DigitalOcean
 
-**Engineering practice:** Git, GitHub Actions, pytest, Jest, Playwright, pull-request review
+**Engineering practice:** Git, GitHub Actions, pytest, Jest, Playwright, pull-request review, Claude Code
 
 ## Earlier ML repos
 
@@ -33,6 +33,10 @@ MEng in Electrical and Computer Engineering, University of Toronto. Open to part
 
 Before graduate school I spent nearly six years in engineering.
 
-EE284A Introduction to Internet of Things, Stanford University (graduate, online, Spring 2024), grade A+. One of 10 people admitted globally to take the course online that quarter. I wrote a 37-page survey of wireless technologies for IoT, from Wi-Fi HaLow to 6G, alone, and defended it alone in an independent 20-minute presentation with questions.
+EE284A Introduction to Internet of Things, Stanford University (graduate, online, Spring 2024). One of 10 students admitted globally to Dr. Fouad Tobagi's Spring 2024 class through the Stanford non-degree program. Independent 37-page survey of IoT wireless technologies through 5G and 6G, defended in a 20-minute presentation. Grade A+.
+
+## How I use AI
+
+Each README says which parts AI wrote and which I designed and checked.
 
 [Portfolio](https://nabeegh-khan.github.io) · [Resume (PDF)](https://nabeegh-khan.github.io/assets/Nabeegh_Khan_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/nabeeghkhan/) · nabeegh.as.khan@gmail.com · Cambridge, Ontario
