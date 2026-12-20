@@ -2,7 +2,7 @@
 
 I like building machine learning systems that start from a real user problem, and I want every output to be something I can trace back to its source.
 
-MEng in Electrical and Computer Engineering, University of Toronto. Open to part-time roles from January 2027, and full-time ML, AI, software and full-stack roles from May 3, 2027.
+MEng in Electrical and Computer Engineering, University of Toronto. Open to ML, AI, software and full-stack roles. Part time from January 2027 · Full time from May 2027.
 
 ## Featured work
 
