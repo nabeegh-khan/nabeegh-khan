@@ -39,4 +39,4 @@ EE284A Introduction to Internet of Things, Stanford University (graduate, online
 
 Each README says which parts AI wrote and which I designed and checked.
 
-[Portfolio](http://nabeeghkhan.com) · [Resume (PDF)](http://nabeeghkhan.com/assets/Nabeegh_Khan_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/nabeeghkhan/) · nabeegh.as.khan@gmail.com · Cambridge, Ontario
+[Portfolio](https://nabeeghkhan.com) · [Resume (PDF)](https://nabeeghkhan.com/assets/Nabeegh_Khan_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/nabeeghkhan/) · nabeegh.as.khan@gmail.com · Cambridge, Ontario
